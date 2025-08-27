@@ -1,0 +1,108 @@
+/* (same CSS as previously provided) */
+.culture-page-container {
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+  color: #222;
+  max-width: 900px;
+  margin: 40px auto;
+  padding: 0 20px;
+  line-height: 1.6;
+}
+
+.culture-hero-section {
+  text-align: center;
+  margin-bottom: 60px;
+}
+
+.culture-hero-title {
+  font-size: 2.8rem;
+  font-weight: 700;
+  margin-bottom: 15px;
+  color: #004aad;
+}
+
+.culture-hero-subtitle {
+  font-size: 1.3rem;
+  color: #555;
+}
+
+.culture-section-title {
+  font-size: 2rem;
+  font-weight: 700;
+  margin-bottom: 25px;
+  border-bottom: 3px solid #004aad;
+  padding-bottom: 8px;
+}
+
+.culture-values-section {
+  margin-bottom: 60px;
+}
+
+.culture-values-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+  gap: 25px;
+}
+
+.culture-value-card {
+  padding: 20px;
+  border-radius: 8px;
+  background-color: #f4f7fc;
+  box-shadow: 0 3px 10px rgba(0, 0, 0, 0.1);
+}
+
+.culture-value-title {
+  font-size: 1.4rem;
+  font-weight: 700;
+  color: #004aad;
+  margin-bottom: 10px;
+}
+
+.culture-value-desc {
+  font-size: 1rem;
+  color: #444;
+}
+
+.culture-work-section,
+.culture-team-section,
+.culture-growth-section,
+.culture-events-section {
+  margin-bottom: 50px;
+  max-width: 700px;
+  margin-left: auto;
+  margin-right: auto;
+  text-align: center;
+}
+
+.culture-section-text {
+  font-size: 1.1rem;
+  color: #333;
+}
+
+.culture-cta-section {
+  text-align: center;
+  padding: 40px 20px;
+  background-color: #004aad;
+  border-radius: 10px;
+}
+
+.culture-cta-title {
+  color: #fff;
+  font-size: 2rem;
+  font-weight: 700;
+  margin-bottom: 20px;
+}
+
+.culture-cta-text {
+  color: #dbeaff;
+  font-size: 1.1rem;
+}
+
+.culture-cta-link {
+  color: #ffd166;
+  text-decoration: none;
+  font-weight: 600;
+}
+
+.culture-cta-link:hover {
+  text-decoration: underline;
+}
